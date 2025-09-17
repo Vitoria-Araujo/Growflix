@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrowFlix - Home</title>
+    <link rel="stylesheet" href="/assets/libs/bootstrap-5.3.5/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="bg-black text-white-50">
+    <header class="header-bg">
+        <nav class="navbar navbar-expand-lg bg-transparent ps-3">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="index.html">
+                <img src="/assets/images/logo-growflix.svg" alt="Growflix logo" width="120" height="30" class="d-block">
+              </a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav">
+                  <a class="nav-link text-white" href="index.html">Início</a>
+                  <a class="nav-link" href="#growcast">Growcast[episódios]</a>
+                  <a class="nav-link" href="#webinar">Webinar em Flutter</a>
+                  <a class="nav-link" href="#jornada">Jornada UX/UI</a>
+                  <a class="nav-link" href="#diversos">Diversos</a>
+                </div>
+              </div>
+            </div>
+        </nav>
+
+        <div class="content">
+            <small class="text-white fw-bold">PODCAST</small>
+
+            <h1 class="text-light display-1 fw-bold">GROWCAST</h1>
+
+            <a href="#">
+                <button class="btn btn-light fw-bold" onclick="openVideo(1)">
+                    <img src="./assets/libs/bootstrap-icons-1.11.3/play-fill.svg" alt="Play icon"> Assistir
+                </button>
+            </a>
+        </div>
+    </header>    
+
+    <section class="growcast py-1" id="growcast">
+      <a href="#growcast" class="text-decoration-none text-light fw-bold orange-hover">
+        Growcast [Episódios] <img src="./assets/libs/bootstrap-icons-1.11.3/play-fill.svg" alt="Play icon" class="icon-white">
+      </a>
+      <div class="videos-container">
+        <div class="row"></div>
+      </div>
+    </section>
+
+    <section class="webinar py-5" id="webinar">
+      <a href="#webinar" class="text-decoration-none text-light fw-bold orange-hover">
+        Webinar em Flutter <img src="./assets/libs/bootstrap-icons-1.11.3/play-fill.svg" alt="Play icon" class="icon-white">
+      </a>
+      <div class="videos-container">
+        <div class="row"></div>
+      </div>
+    </section>
+
+    <section class="jornada py-5" id="jornada">
+      <a href="#jornada" class="text-decoration-none text-light fw-bold orange-hover">
+        Jornada UX/UI <img src="./assets/libs/bootstrap-icons-1.11.3/play-fill.svg" alt="Play icon" class="icon-white">
+      </a>
+      <div class="videos-container">
+        <div class="row"></div>
+      </div>
+    </section>
+
+    <section class="diversos gray-hr py-5" id="diversos">
+      <a href="#diversos" class="text-decoration-none text-light fw-bold orange-hover">
+        Diversos <img src="./assets/libs/bootstrap-icons-1.11.3/play-fill.svg" alt="Play icon" class="icon-white">
+      </a>
+      <div class="videos-container">
+        <div class="row"></div>
+      </div>
+    </section>
+
+    <div class="modal fade" id="modalVideo" tabindex="-1" aria-labelledby="modalVideoLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content bg-transparent border-0">
+          <div class="modal-header border-0">
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body p-0">
+            <div class="ratio ratio-16x9">
+              <iframe id="video-frame" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="container-fluid py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 mb-4">Dúvidas? Ligue 0800 591 8942</div>
+  
+          <div class="col-6 col-sm-3">
+            <p class="small">Perguntas frequentes</p>
+            <p class="small">Relações com investidores</p>
+            <p class="small">Formas de assistir</p>
+            <p class="small">Informações corporativas</p>
+            <p class="small">Só na Growflix</p>
+          </div>
+  
+          <div class="col-6 col-sm-3">
+            <p class="small">Central de Ajuda</p>
+            <p class="small">Carreiras</p>
+            <p class="small">Termos de Uso</p>
+            <p class="small">Entre em contato</p>
+          </div>
+  
+          <div class="col-6 col-sm-3">
+            <p class="small">Conta</p>
+            <p class="small">Resgatar cartão pré-pago</p>
+            <p class="small">Privacidade</p>
+            <p class="small">Teste de velocidade</p>
+          </div>
+  
+          <div class="col-6 col-sm-3">
+            <p class="small">Media Center</p>
+            <p class="small">Comprar cartão pré-pago</p>
+            <p class="small">Preferências de cookies</p>
+            <p class="small">Avisos legais</p>
+          </div>
+  
+          <div class="col-12 pt-4">Growflix Growdev</div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/assets/libs/bootstrap-5.3.5/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/script.js"></script>
+</body>
+</html>
